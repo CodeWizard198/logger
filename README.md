@@ -66,7 +66,7 @@ The logger outputs JSON with the following structure:
   "pathname": "/path/to/file.go",
   "lineno": 21,
   "message": "Application started",
-  "fields": {
+  "args": {
     "env": "production",
     "version": "1.0.0"
   },
@@ -85,7 +85,7 @@ The logger outputs JSON with the following structure:
 | `pathname` | string | Source file path |
 | `lineno` | int | Source line number |
 | `message` | string | Log message |
-| `fields` | object | Additional structured fields (optional) |
+| `args` | object | Additional structured fields (optional) |
 | `exc` | string | Stack trace for ERROR level and above (optional) |
 
 ## API Reference
